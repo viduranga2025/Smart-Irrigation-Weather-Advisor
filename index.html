@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriWeather - Irrigation Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="weather-card">
+        <div class="search">
+            <input type="text" id="cityInput" placeholder="Enter Village/City (e.g. Matale)">
+            <button onclick="getAgriWeather()"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+
+        <div id="weatherDisplay" class="display-none">
+            <div class="weather-info">
+                <h2 id="cityName">City Name</h2>
+                <img id="weatherIcon" src="" alt="Weather Icon">
+                <h1 id="temp">28°C</h1>
+                <p id="description">Partly Cloudy</p>
+            </div>
+
+            <div class="details">
+                <div class="col">
+                    <i class="fa-solid fa-droplet"></i>
+                    <div>
+                        <p class="humidity">50%</p>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <i class="fa-solid fa-wind"></i>
+                    <div>
+                        <p class="wind">15 km/h</p>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="irrigationAlert" class="alert-box">
+                <i class="fa-solid fa-faucet-drip"></i>
+                <h3 id="adviceTitle">Checking Soil...</h3>
+                <p id="adviceText">Please wait for the forecast.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
